@@ -1,0 +1,873 @@
+[
+  {
+    "id": "b5f46fec-0c6f-45eb-b98b-9d032fdb279e",
+    "raceId": "85f21590-3a6d-4ed7-a000-981498b608af",
+    "horse": {
+      "name": "Midnight",
+      "baseSpeed": 16.8,
+      "stamina": 0.85,
+      "temperament": 0.4
+    },
+    "type": "WIN",
+    "stake": 10.00,
+    "odds": 5.42
+  },
+  {
+    "id": "3f53eac9-4359-4750-bc9c-69ebe28470d6",
+    "raceId": "85f21590-3a6d-4ed7-a000-981498b608af",
+    "horse": {
+      "name": "Midnight",
+      "baseSpeed": 16.8,
+      "stamina": 0.85,
+      "temperament": 0.4
+    },
+    "type": "WIN",
+    "stake": 10.00,
+    "odds": 5.42
+  },
+  {
+    "id": "f1cd623d-125c-4b10-9bb3-e9d5d29edf84",
+    "raceId": "85f21590-3a6d-4ed7-a000-981498b608af",
+    "horse": {
+      "name": "Midnight",
+      "baseSpeed": 16.8,
+      "stamina": 0.85,
+      "temperament": 0.4
+    },
+    "type": "WIN",
+    "stake": 10.00,
+    "odds": 5.42
+  },
+  {
+    "id": "2e0c29dd-4fa9-4f7c-bd73-8e64f1bd0265",
+    "raceId": "85f21590-3a6d-4ed7-a000-981498b608af",
+    "horse": {
+      "name": "Midnight",
+      "baseSpeed": 16.8,
+      "stamina": 0.85,
+      "temperament": 0.4
+    },
+    "type": "WIN",
+    "stake": 10.00,
+    "odds": 5.42
+  },
+  {
+    "id": "f1dda4bc-24c7-4ad7-800c-9d7976548164",
+    "raceId": "85f21590-3a6d-4ed7-a000-981498b608af",
+    "horse": {
+      "name": "Midnight",
+      "baseSpeed": 16.8,
+      "stamina": 0.85,
+      "temperament": 0.4
+    },
+    "type": "WIN",
+    "stake": 10.00,
+    "odds": 5.42
+  },
+  {
+    "id": "38f5a06b-8901-428a-8b7a-ab7336135b85",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "SHOW",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "73ee8302-5aa4-4162-9f27-fccd16f1cef5",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "6ce513a0-d78f-4192-96a0-3e1fe655962a",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "5c0fbefe-253d-4297-b710-b8621fb4704d",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "a7c8e9c1-fd0c-40dd-a8cd-34883cb8e82e",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "6b108680-58d6-45b6-b907-5f2a0712ffc5",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "ebb0caa8-c9ae-4e08-8f7c-412f27055c5f",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "1754ade8-d501-4e12-82c8-dbff0b15d718",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "fa736b6e-d77f-4acb-a5c4-2cc53a0f47bd",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "6beed9eb-2779-4c2f-b09e-278896c46a25",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "0f9d2c16-ea7d-4a8e-bf61-e2f269503a93",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "fd785fb8-98bf-4338-9d57-b0193249ba8d",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "14e74814-b08b-47f4-bf93-7fc97b2c12b5",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "c2ec046f-0565-49b8-a2ef-45473b54d286",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "1f73c885-68e9-4289-b5d4-9159fd28d694",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "143e723a-42ce-472f-8545-bd72f2f258aa",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "7c4e64f7-3e78-4634-9d63-746c0a6e7147",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "6d33ac02-3b0f-4623-a8e9-bb755f2b6e44",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "9b795ee1-0a2c-4877-853b-405127e2e35a",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "f0406eb7-59f1-494c-825d-8c609858b134",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "d91fb3e5-f8e2-4ce7-a0a6-1d2b92dd1eff",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "6e78f57a-7382-4061-b96c-a1020f2490cb",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "8a291191-e1ac-4460-ab73-13e0485004a4",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "48a5fa83-75a6-4ede-81cc-4c1c517ff909",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "a41da357-a724-49d7-b278-b4e4fd3909cd",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "e684f7a3-29ab-4402-ae90-45bf6e992b74",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "4268f157-b045-43e1-84b7-cf7922d659cb",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "20a647c3-1316-4ce4-9d87-1c4198601122",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "15538160-df77-4e1a-b3a4-c94b65de95e8",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "ac140f29-e6fe-4022-8998-d9031453652f",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "ca528c7f-a079-4a04-8e21-e263cef3562f",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "129eef2a-e0cd-4081-b7a7-d79a8ee299c0",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "fcb36ea5-e301-4279-aa96-5b6dd483eb4e",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "b2137be7-9021-4572-93df-3cc7ae08857f",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "6fdce1b4-c9b0-4eee-9fe6-3b56884b2050",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "1ec140a1-877a-4b34-8e4a-4e83954bdf54",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "9db60fea-6e5c-488d-973f-82300103457c",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "444883cb-37a3-495c-91af-77826107986f",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "9cb7166b-b645-4040-9b24-29e6fd220e3f",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "55d3bad6-014b-4d5a-a57a-abf7c4cbeead",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "a73c7615-813e-49b6-958b-3a3b2bda18e4",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "23ab0af4-84fd-4d5a-8d1d-119b1604ddf4",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "6884bacc-ce5d-4f52-ad1f-0a02b7ae03be",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "4c850bda-96ec-4659-a015-61eb4d573538",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "e91e09c9-ffec-421d-b329-236937b9f57a",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "97f08349-25fe-4cc3-a99c-3d3456763143",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "69ca628b-7e98-40b7-938a-ce0fcf8bc01e",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "19148eaa-681b-4193-b638-6217faba8579",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "4894d04b-cb08-4367-914a-8534aef6c644",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "10b30932-7e00-4571-ac7f-39ac9bafe335",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "ede300ae-d816-44cd-8cc9-c50268909101",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "8ae3d23f-092f-4924-bd61-c0ecbf746aea",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "054dac27-1e6d-47b5-9678-ff28921b2704",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "08748ee8-3a0d-42fa-b8b3-be985da9a167",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "0900eb54-7960-41be-9955-6235d509f99e",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "339ff330-caaf-4fcf-874a-713b45c45c41",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "3fcd3250-00bc-4b6b-9314-3fe26ddc1729",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "e31e88f3-cca1-46f4-91e1-8e0cd0181a0b",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "646d6961-88d8-4102-a120-7887468aa5af",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "63d39b17-191c-48e6-9288-92bc28a14c29",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "913bdd17-5244-44b8-9246-fa0c686d9611",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  },
+  {
+    "id": "5682f916-78b2-4111-852d-2fe2918ee6d3",
+    "raceId": "c61e0b8f-2b8e-4715-9133-aee36e9f8d4f",
+    "horse": {
+      "name": "Comet",
+      "baseSpeed": 17.2,
+      "stamina": 0.8,
+      "temperament": 0.5
+    },
+    "type": "PLACE",
+    "stake": 10.00,
+    "odds": 5.35
+  }
+]
